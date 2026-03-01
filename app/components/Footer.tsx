@@ -36,7 +36,7 @@ export default function Footer() {
           <div className="footer-contacts">
             <h4 className="footer-title">Контакты</h4>
             <ul className="footer-links">
-              <li><a href="tel:+77001234567">+7 700 123 45 67</a></li>
+              <li><a href="tel:+77077871155">+7 707 787 11 55</a></li>
               <li><a href="mailto:info@rockbeton.kz">info@rockbeton.kz</a></li>
               <li>г. Алматы</li>
             </ul>

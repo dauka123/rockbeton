@@ -47,7 +47,7 @@ export default function Contact() {
               </div>
               <div className="contact-text">
                 <span>Телефон</span>
-                <a href="tel:+77001234567">+7 700 123 45 67</a>
+                <a href="tel:+77077871155">+7 707 787 11 55</a>
               </div>
             </div>
 
